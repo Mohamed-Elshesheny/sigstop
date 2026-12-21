@@ -42,6 +42,6 @@ jobs:
         run: swift build -c release
 
       - name: Analyze
-        uses: github/codeql-action/analyze@4e94bd11f71e507f7f87df81788dff88d1dacbfb # v3.30.5
+        uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v3.30.5
         with:
           category: "/language:swift"
